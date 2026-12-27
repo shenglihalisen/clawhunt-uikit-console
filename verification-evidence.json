@@ -1,0 +1,42 @@
+{
+  "verify_mode": {
+    "components_expected": 12,
+    "components_rendered": 12,
+    "component_names": [
+      "Button",
+      "Input",
+      "Select",
+      "Checkbox",
+      "Radio",
+      "Switch",
+      "Tag",
+      "Table",
+      "Pagination",
+      "Modal",
+      "Drawer",
+      "Toast"
+    ],
+    "states_declared": 43,
+    "table_rows": 23,
+    "per_page": 8,
+    "pages": 3,
+    "external_requests": 0,
+    "console_errors": 0
+  },
+  "token_check": {
+    "tokens_checked": 26,
+    "css_variables_found": 26,
+    "missing": [],
+    "mismatches": [],
+    "extra_css_variables": [],
+    "diff": 0,
+    "passed": true
+  },
+  "interaction_check": {
+    "toasts_after_modal_ok": [
+      "success:实例已创建"
+    ],
+    "pages": 3
+  },
+  "runner": "Node.js v24.22.3 minimal DOM stub executing solution/components.js with ?verify=1; Python 3.13 stdlib tools/check_tokens.py"
+}

@@ -18,4 +18,5 @@
 | solution/index.html | HTML5 | 见 README 目录树 |
 | solution/styles.css | CSS3 | 见 README 目录树 |
 | tools/check_tokens.py | Python | 见 README 目录树 |
+| verification-evidence.json | JSON | 见 README 目录树 |
 | MANIFEST.md | Markdown | 本清单 |
