@@ -101,8 +101,7 @@
   }
   function buildTag() {
     var box = h('div', { class: 'row' }, [h('span', { class: 'tag', text: '默认' }), h('span', { class: 'tag tag--primary', text: '信息' }), h('span', { class: 'tag tag--success', text: '成功' }), h('span', { class: 'tag tag--warning', text: '警告' }), h('span', { class: 'tag tag--danger', text: '危险' })]);
-    var closable = h('span', { class: 'tag tag--primary' }, [h('span', { text: '可关闭' }), h('button', { class: 'tag__close', type: 'button', text: '×' })]);
-    closable.querySelector = closable.querySelector || function () { return closable.children[1]; };
+    var closable = h('span', { class: 'tag tag--primary' }, [h('span', { text: '可关闭' }), h('button', { class: 'tag__close', type: 'button', text: '×', 'aria-label': '移除标签' })]);
     var closeBtn = closable.children[1];
     closeBtn.addEventListener('click', function () { closable.style.display = 'none'; });
     box.appendChild(closable);
