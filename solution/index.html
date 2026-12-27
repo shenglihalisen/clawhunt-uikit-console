@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>云枢 Console · 后台 UI 组件库复刻</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">云</span><div><h1>云枢 Console</h1><small>后台 UI 组件库设计稿复刻 · 12 类组件 · tokens.json 驱动</small></div></div>
+    <div class="topbar-actions">
+      <button class="btn" type="button" onclick="window.__UIKIT__ &amp;&amp; window.__UIKIT__.toast('info','已同步设计令牌')">同步令牌</button>
+      <a class="btn btn--primary" href="../../README.md">题包说明</a>
+    </div>
+  </header>
+  <pre id="verify-result" hidden></pre>
+  <main class="gallery" id="gallery"></main>
+  <footer class="footer">原创 MIT 代码 / CC0-1.0 设计稿 · 零外部依赖 · 令牌来源 inputs/tokens.json</footer>
+  <script src="components.js"></script>
+</body>
+</html>
